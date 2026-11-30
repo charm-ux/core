@@ -38,27 +38,25 @@ yarn add @charm-ux/core @charm-ux/theming
 
 ### Basic Usage
 
+Add the following to your application's client-side JavaScript or TypeScript entry point:
+
+```javascript
+import '@charm-ux/core/dist/themes/charm/theme.css';
+import '@charm-ux/core/dist/components/button/index.js';
+```
+
+Then use the component in your application's markup:
+
 ```html
-<!DOCTYPE html>
-<html>
-  <head>
-    <script type="module">
-      import '@charm-ux/core/components/button/button.js';
-    </script>
-  </head>
-  <body>
-    <charm-button>Click Me</charm-button>
-  </body>
-</html>
+<ch-button>Click Me</ch-button>
 ```
 
 ### Using with JavaScript
 
 ```javascript
-import { CharmButton } from '@charm-ux/core';
+import '@charm-ux/core/dist/components/button/index.js';
 
-// Components are automatically registered
-const button = document.createElement('charm-button');
+const button = document.createElement('ch-button');
 button.textContent = 'Click Me';
 document.body.appendChild(button);
 ```
@@ -66,11 +64,12 @@ document.body.appendChild(button);
 ### Using with TypeScript
 
 ```typescript
-import { CharmButton } from '@charm-ux/core';
+import '@charm-ux/core/dist/components/button/index.js';
+import type { CoreButton } from '@charm-ux/core';
 
-const button = new CharmButton();
+const button = document.createElement('ch-button') as CoreButton;
 button.textContent = 'Click Me';
-button.variant = 'primary';
+button.disabled = true;
 document.body.appendChild(button);
 ```
 
