@@ -145,7 +145,7 @@ document.documentElement.style.cssText = theme;
 ### Prerequisites
 
 - Node.js 24.11.0, pinned in [.nvmrc](.nvmrc). After cloning, run `nvm install && nvm use` from the repository root, or install that version using your preferred version manager.
-- pnpm 9
+- pnpm 9.15.9, pinned in the root `package.json` (`packageManager`).
 
 ### Setup
 
