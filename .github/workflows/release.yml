@@ -57,6 +57,15 @@ jobs:
       - name: Build packages
         run: pnpm build
 
+      - name: Check lint and formatting
+        run: pnpm verify
+
+      - name: Install Playwright Browsers
+        run: pnpm --filter @charm-ux/core exec playwright install --with-deps
+
+      - name: Run tests
+        run: pnpm test
+
       # Publishing authenticates via OIDC trusted publishers configured on the
       # npm packages — deliberately no NPM_TOKEN/NODE_AUTH_TOKEN so npm cannot
       # fall back to token auth.
