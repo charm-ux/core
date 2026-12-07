@@ -58,3 +58,5 @@ After registration, use the component's tag in your application's markup:
 ```html
 <ch-button>My button</ch-button>
 ```
+
+Continue with the [Usage guide](./usage.md) for attributes, properties, slots, events, methods, and [CSS customization](./usage.md#css-custom-properties).
