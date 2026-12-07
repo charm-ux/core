@@ -187,8 +187,6 @@ Add new color tokens and update button component to use them
 
 Releases are automated via GitHub Actions:
 
-The standalone release workflow builds the packages (`pnpm build`), checks lint and formatting (`pnpm verify`), installs Playwright browsers, and runs the package tests (`pnpm test`) before creating a version PR or publishing to npm. Any failed validation step blocks the release action; a separate CI run is not used as the publishing gate.
-
 1. When PRs with changesets are merged to `main`, a "Version Packages" PR is automatically created
 2. This PR updates package versions and CHANGELOGs based on the changesets
 3. When the "Version Packages" PR is merged, packages are automatically published
