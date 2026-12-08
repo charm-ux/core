@@ -25,17 +25,21 @@ yarn add @charm-ux/core
 
 ## Include the theme
 
-The library theme is a CSS stylesheet that provides default custom properties and styles for the components.
+The theme stylesheet provides shared CSS custom properties and default styles for the components.
 
-To use the theme, you must include the theme stylesheet:
+Include it in your HTML document's `<head>` if your server exposes this path:
 
 ```html
 <link rel="stylesheet" href="./node_modules/@charm-ux/core/dist/themes/charm/theme.css" />
 ```
 
-Depending on your build process and any bundler you may be using, you may need to copy the CSS file to a location that your build process can access. For example, you may need to copy the CSS file to a public directory and update the href path in the link tag.
+Otherwise, copy the stylesheet into your publicly served assets and update `href`. Refresh the copy when upgrading the package.
 
-See [CSS custom properties in the Usage guide](../usage/#css-custom-properties) for basic customization.
+If your build tool supports CSS imports, you can instead add this to your application's JavaScript entry file:
+
+```javascript
+import '@charm-ux/core/dist/themes/charm/theme.css';
+```
 
 ## Use the components
 
@@ -55,4 +59,4 @@ After registration, use the component's tag in your application's markup:
 <ch-button>My button</ch-button>
 ```
 
-Continue with the [Usage guide](../usage/) for attributes, properties, slots, events, methods, and [CSS customization](../usage/#css-custom-properties).
+Continue with the [Usage guide](./usage.md) for attributes, properties, slots, events, methods, and [CSS customization](./usage.md#css-custom-properties).
