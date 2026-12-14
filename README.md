@@ -22,6 +22,8 @@ This monorepo contains the following packages:
 
 ## 🚀 Quick Start
 
+Building this repository or running the documentation site locally? Start with the contributor guide's [prerequisites](./CONTRIBUTING.md#prerequisites), [setup instructions](./CONTRIBUTING.md#setup), and [development server commands](./CONTRIBUTING.md#running-the-development-server). Use the pinned Node.js version before installing dependencies or building.
+
 ### Installation
 
 ```bash
