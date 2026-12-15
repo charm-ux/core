@@ -124,6 +124,11 @@ export default css`
     outline: 0;
   }
 
+  .form-control-input:has(> .form-control-base-input:focus-visible) {
+    outline: var(--focus-outline, 2px solid currentColor);
+    outline-offset: var(--focus-outline-offset, 2px);
+  }
+
   .form-control-input-start,
   .form-control-input-end {
     line-height: 1;
@@ -170,7 +175,6 @@ export default css`
 
   :host([invalid]) .form-control-has-interaction .form-control-input {
     border-color: var(--form-control-invalid-border-color);
-    outline-color: var(--form-control-invalid-border-color);
   }
 
   :host([invalid]) .form-control-has-interaction .form-control-error-text {
@@ -290,7 +294,8 @@ export default css`
       opacity: 1;
     }
 
-    .form-control-input:focus-within {
+    .form-control-input:focus-within,
+    .form-control-input:has(> .form-control-base-input:focus-visible) {
       outline: 2px solid ${SystemColors.Highlight};
     }
   }
