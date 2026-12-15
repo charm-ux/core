@@ -1,5 +1,4 @@
 import { css } from 'lit';
-import { SystemColors } from '../../theme/styles/system-colors.js';
 
 export default css`
   :host {
@@ -104,20 +103,10 @@ export default css`
     background: var(--accordion-item-hover-bg-color);
     border-color: var(--accordion-item-hover-border-color);
     color: var(--accordion-item-hover-fg-color);
-    outline: none;
   }
 
   .summary:focus-visible {
-    outline: var(--focus-outline, 2px solid currentColor);
-    /* Keep the ring inside the base's overflow clip. */
-    outline-offset: calc(-1 * var(--focus-outline-size, 2px));
-  }
-
-  @media screen and (forced-colors: active) {
-    .summary:focus-visible {
-      outline: 2px solid ${SystemColors.Highlight};
-      outline-offset: -2px;
-    }
+    outline-offset: calc(-1 * var(--focus-outline-size));
   }
 
   :host([animated]) .base::details-content {

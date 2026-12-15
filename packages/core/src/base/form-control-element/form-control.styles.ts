@@ -120,13 +120,9 @@ export default css`
     border-color: var(--form-control-focus-border-color);
   }
 
-  .form-control-input:focus-visible {
-    outline: 0;
-  }
-
-  .form-control-input:has(> .form-control-base-input:focus-visible) {
-    outline: var(--focus-outline, 2px solid currentColor);
-    outline-offset: var(--focus-outline-offset, 2px);
+  .form-control-input:has(:focus-visible) {
+    outline: var(--focus-outline);
+    outline-offset: var(--focus-outline-offset);
   }
 
   .form-control-input-start,
@@ -294,8 +290,7 @@ export default css`
       opacity: 1;
     }
 
-    .form-control-input:focus-within,
-    .form-control-input:has(> .form-control-base-input:focus-visible) {
+    .form-control-input:focus-within {
       outline: 2px solid ${SystemColors.Highlight};
     }
   }
