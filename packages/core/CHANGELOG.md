@@ -1,5 +1,18 @@
 # CHARM-UX Core Changelog
 
+## 1.0.0
+
+### Major Changes
+
+- ecd1b36: Release @charm-ux/core v1.0.0, the first stable release of accessible, headless web components, utilities, and styles for building design systems.
+
+### Patch Changes
+
+- 5b27b8a: Restore visible keyboard focus for accordion items, range inputs, and invalid input, select, and text area controls.
+- 5d0a1cf: Exclude inert elements and their flat-tree descendants from popup focus-trap endpoints, including content assigned to inert slots or shadow wrappers.
+- 7dff2a4: Restore CSS reset protection against flashes of undefined custom elements, with a 200 ms fallback that keeps content accessible when components fail to load.
+- dbb40be: Make Select inherit `line-height` instead of a hardcoded `1` so user text-spacing overrides (WCAG 1.4.12) apply. The open native option list is not affected.
+
 ## 0.5.2
 
 ### Patch Changes
