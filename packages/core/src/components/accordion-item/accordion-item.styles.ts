@@ -103,7 +103,10 @@ export default css`
     background: var(--accordion-item-hover-bg-color);
     border-color: var(--accordion-item-hover-border-color);
     color: var(--accordion-item-hover-fg-color);
-    outline: none;
+  }
+
+  .summary:focus-visible {
+    outline-offset: calc(-1 * var(--focus-outline-size));
   }
 
   :host([animated]) .base::details-content {

@@ -120,8 +120,9 @@ export default css`
     border-color: var(--form-control-focus-border-color);
   }
 
-  .form-control-input:focus-visible {
-    outline: 0;
+  .form-control-input:has(:focus-visible) {
+    outline: var(--focus-outline);
+    outline-offset: var(--focus-outline-offset);
   }
 
   .form-control-input-start,
@@ -170,7 +171,6 @@ export default css`
 
   :host([invalid]) .form-control-has-interaction .form-control-input {
     border-color: var(--form-control-invalid-border-color);
-    outline-color: var(--form-control-invalid-border-color);
   }
 
   :host([invalid]) .form-control-has-interaction .form-control-error-text {
