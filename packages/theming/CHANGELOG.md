@@ -1,6 +1,10 @@
 # CHARM-UX Theming Changelog
 
-## 0.2.1
+## 1.0.0
+
+### Major Changes
+
+- 756e131: Release @charm-ux/theming v1.0.0, the first stable release of theme generation and design token utilities for Charm design systems.
 
 ### Patch Changes
 
